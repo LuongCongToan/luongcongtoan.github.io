@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kotoba Privacy Policy</title>
+<meta name="description" content="Privacy policy for Kotoba, an app for learning Japanese on iPhone, iPad and Apple Watch.">
+<style>
+  :root {
+    color-scheme: light dark;
+    --bg: #ffffff;
+    --fg: #16181d;
+    --muted: #5d636e;
+    --rule: #e3e6ea;
+    --card: #f5f7f9;
+    --accent: #0a7d55;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0e1013;
+      --fg: #e9ecef;
+      --muted: #9aa2ad;
+      --rule: #272b31;
+      --card: #171a1f;
+      --accent: #3ddc97;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--fg);
+    font: 17px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    -webkit-text-size-adjust: 100%;
+  }
+  main { max-width: 44rem; margin: 0 auto; padding: 3rem 16px 5rem; }
+  h1 { font-size: 1.9rem; line-height: 1.25; margin: 0 0 .4rem; letter-spacing: -.01em; }
+  h2 { font-size: 1.2rem; margin: 2.4rem 0 .7rem; letter-spacing: -.005em; }
+  .updated { color: var(--muted); font-size: .92rem; margin: 0 0 2rem; }
+  p { margin: 0 0 1rem; }
+  ul { margin: 0 0 1rem; padding-left: 1.3rem; }
+  li { margin-bottom: .45rem; }
+  a { color: var(--accent); }
+  hr { border: 0; border-top: 1px solid var(--rule); margin: 2.5rem 0; }
+  .lede {
+    background: var(--card);
+    border-left: 3px solid var(--accent);
+    border-radius: 0 10px 10px 0;
+    padding: 1rem 1.1rem;
+    margin: 0 0 2rem;
+  }
+  .lede p:last-child { margin-bottom: 0; }
+  strong { font-weight: 600; }
+  footer { color: var(--muted); font-size: .9rem; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Privacy Policy</h1>
+  <p class="updated">Kotoba, for iPhone, iPad and Apple Watch · Last updated 20 December 2026</p>
+
+  <div class="lede">
+    <p>Kotoba has no accounts, no analytics and no advertising. Your study progress and your exam answers stay on your devices and in your own iCloud. What reaches our server is a sentence you choose to have checked, which is not stored, and a small record of your credits, kept under an anonymous number.</p>
+  </div>
+
+  <h2>What stays on your device</h2>
+  <p>Everything the app remembers is written to a private container on your own devices:</p>
+  <ul>
+    <li>Your study progress: which words you have learned, when each one is due again, and your streak</li>
+    <li>Your mock exam answers and results</li>
+    <li>Your mistake notebook</li>
+    <li>Your settings: level, meaning language, daily new words, reminder time</li>
+    <li>Whether you have Kotoba Plus</li>
+  </ul>
+  <p>None of this is sent to us. Deleting the app removes it from the device.</p>
+
+  <h2>iCloud sync</h2>
+  <p>If you are signed in to iCloud, your study progress is copied to the private iCloud database of your own Apple Account, so it can reach your other devices. Only you can read it; we cannot. You can turn sync off in Profile. Apple's handling of iCloud data is covered by the <a href="https://www.apple.com/legal/privacy/">Apple Privacy Policy</a>.</p>
+
+  <h2>Apple Watch</h2>
+  <p>If you use the Apple Watch app, the words due for review and your settings are copied between your iPhone and your Watch with Apple's Watch Connectivity framework. That transfer happens directly between your own paired devices and does not pass through us.</p>
+
+  <h2>Reminders, pronunciation and voice input</h2>
+  <p>The daily reminder is a local notification scheduled on your device; there is no push server. Japanese pronunciation, including the listening questions of the mock exams, uses the speech voice built into iOS and watchOS and runs on the device.</p>
+  <p>If you write a sentence by voice, the app uses the microphone only while you dictate, and Apple's speech recognition turns what you say into text. Depending on your device, Apple may process that audio on its servers, under the Apple Privacy Policy. Kotoba does not save the audio, and the text goes to our server only if you then ask for it to be checked.</p>
+
+  <h2>Sentence checking</h2>
+  <p>When you write a Japanese sentence and tap to have it checked, the app sends this to our server:</p>
+  <ul>
+    <li>The sentence you wrote, and the word you were practising</li>
+    <li>The language the explanation should be written in</li>
+    <li>Apple's signed record that the app was downloaded from the App Store, and of your subscription if you have Kotoba Plus, so the server can tell how many checks you have each day without an account</li>
+  </ul>
+  <p>The server passes the sentence, the word and the language to Anthropic, whose Claude model writes the correction, and sends the result back to the app. Anthropic does not use this data to train its models.</p>
+  <p>Our server does not store or log your sentence or the correction. Its logs record only whether each request succeeded. So that a check you pay for with credits is not charged twice if the connection drops, it keeps a one-way hash of your last checked sentence for a short while; the sentence cannot be recovered from it.</p>
+
+  <h2>Credits, mock exams and invitations</h2>
+  <p>Credits unlock mock exams and pay for checks beyond the daily limit. So that they work without an account, our server keeps a small record for your copy of the app, filed under a one-way hash of the number in Apple's record of your app download. The hash cannot be turned back into that number or linked to your Apple Account. The record holds:</p>
+  <ul>
+    <li>Your credit balance, the mock exams you have unlocked, and which free exam attempts you have used</li>
+    <li>When the app first contacted the server</li>
+    <li>The days you finished a lesson, as calendar dates, to count your streak reward and an invitation's study days. To know which day it is for you, the app sends your time zone's offset from UTC</li>
+    <li>Hashes of the credit packs you bought, so each purchase is added only once</li>
+    <li>The invite codes you created and whether each has been used, and the code you entered if a friend invited you</li>
+    <li>How many credit-paid checks you have used today</li>
+  </ul>
+  <p>When a friend enters your invite code, our server links your two records so that both of you can receive the reward. Neither of you learns anything about the other beyond the number of days the friend has studied, shown in your invitation history.</p>
+  <p>Your exam answers and results are not sent; only the request to start an attempt, with the exam's name, reaches the server.</p>
+  <p>The server runs on Cloudflare, which handles the network connection as part of delivering each request.</p>
+
+  <h2>Purchases</h2>
+  <p>Kotoba Plus and credit packs are sold through Apple's In-App Purchase system. Apple handles the payment; we never see your card details, billing address or Apple Account. Apple's handling of purchase data is covered by the <a href="https://www.apple.com/legal/privacy/">Apple Privacy Policy</a>.</p>
+
+  <h2>What the app does not do</h2>
+  <ul>
+    <li>No analytics, crash reporting or usage tracking</li>
+    <li>No advertising and no advertising identifiers</li>
+    <li>No third-party SDKs</li>
+    <li>No account, login, email address or phone number</li>
+    <li>No access to your camera, contacts, location or health data. It asks for notifications, for reminders, and for the microphone and speech recognition only if you use voice input</li>
+  </ul>
+
+  <h2>Children</h2>
+  <p>The app is not directed at children under 13 and collects no personal information from anyone, children included.</p>
+
+  <h2>Changes to this policy</h2>
+  <p>If a future version of the app changes what it stores or sends, this page will be updated before that version is released, and the date at the top will change.</p>
+
+  <h2>Contact</h2>
+  <p>Questions about this policy, or about the app: <a href="mailto:ptteam.support@icloud.com">ptteam.support@icloud.com</a></p>
+
+  <hr>
+  <footer>
+    <p>Kotoba word data comes from the JMdict dictionary file of the Electronic Dictionary Research and Development Group, used under its licence (CC BY-SA 4.0). Other languages, example sentences and mock exams are written with AI assistance.</p>
+  </footer>
+</main>
+</body>
+</html>
